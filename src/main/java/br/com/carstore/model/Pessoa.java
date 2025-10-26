@@ -2,7 +2,7 @@ package br.com.carstore.model;
 
 import jakarta.persistence.*;
 import lombok.Data;
-
+// teste
 @Entity
 @Data
 public class Pessoa {
